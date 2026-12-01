@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" width="180" alt="ENPOWER logo: the symbols β and ϕ inside a ring of data points joined to the base classifiers that vote them correctly, each classifier sized by its Banzhaf value">
+  </picture>
+</p>
+
 # ENPOWER: exact power indices for plurality-voting ensembles
 
 [![tests](https://github.com/iliesarpe/enpower/actions/workflows/tests.yml/badge.svg)](https://github.com/iliesarpe/enpower/actions/workflows/tests.yml)
